@@ -1,0 +1,10 @@
+[package]
+name = "wesl-bug"
+version = "0.1.0"
+edition = "2024"
+
+[build-dependencies]
+wesl = "0.2"
+
+[dependencies]
+wesl = "0.2"
